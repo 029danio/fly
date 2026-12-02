@@ -259,4 +259,4 @@ Windows / Mac 推荐 [Clash Verge Rev](https://github.com/clash-verge-rev/clash-
 
 ------------------
 
-😍😍😍 TG免费福利搜索：https://t.me/jisou?start=a_1759844134 电报神器，搜啥有啥。［聊天框发送要搜的关键词，就可以了］
+😍😍😍 TG免费福利搜索：https://t.me/soso?start=a_1496235010 电报神器，搜啥有啥。［聊天框发送要搜的关键词，就可以了］
