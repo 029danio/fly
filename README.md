@@ -1,6 +1,6 @@
 # 机场推荐 2026：稳定高速翻墙机场 / VPN 推荐（每月更新）
 
-> **内容最后更新：2026年12月14日**｜本页每月更新，榜单内均为国内实测可用的翻墙机场节点，采用 Shadowsocks / V2Ray / Trojan 等协议，稳定高速。
+> **内容最后更新：2026年12月17日**｜本页每月更新，榜单内均为国内实测可用的翻墙机场节点，采用 Shadowsocks / V2Ray / Trojan 等协议，稳定高速。
 
 ![image](https://github.com/user-attachments/assets/1a9306ff-8fd5-4832-8682-d44c74a6f283)
 
@@ -240,7 +240,7 @@ LV3（¥39.99/月）以上带 IEPL 专线，LV4（¥49.99/月）更是全 IEPL �
 
 [点击获取 clash 官方软件（含 Windows、安卓、MacOS）](https://github.com/029danio/clash)
 
-Windows / Mac 推荐 [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest)（最新版 v2.5.10，2026 年 11 月 3 日发布）；安卓推荐 [v2rayNG](https://github.com/2dust/v2rayNG/releases/latest)（最新版 2.3.15，2026 年 11 月 1 日发布）。mihomo 内核最新版 [v1.19.35](https://github.com/MetaCubeX/mihomo/releases/latest)（2026 年 12 月 12 日发布），Clash Verge Rev 等客户端均基于该内核。
+Windows / Mac 推荐 [Clash Verge Rev](https://github.com/clash-verge-rev/clash-verge-rev/releases/latest)（最新版 v2.6.0，2026 年 12 月 15 日发布）；安卓推荐 [v2rayNG](https://github.com/2dust/v2rayNG/releases/latest)（最新版 2.3.15，2026 年 11 月 1 日发布）。mihomo 内核最新版 [v1.19.35](https://github.com/MetaCubeX/mihomo/releases/latest)（2026 年 12 月 12 日发布），Clash Verge Rev 等客户端均基于该内核。
 
 ## 贡献
 
